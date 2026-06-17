@@ -45,13 +45,15 @@ O CodeSandbox executa o agente no navegador, sem instalar nada.
 1. Acesse **https://console.groq.com/keys** e faça login (Google ou GitHub).
 2. Clique em **Create API Key**, dê um nome (ex: `desafio-fiap`) e confirme.
 3. **Copie a chave agora** — ela só aparece uma vez.
-4. No CodeSandbox, abra **Env Variables / Secrets** e crie a variável `GROQ_API_KEY` colando a sua chave.
+4. No CodeSandbox, na lista de arquivos à esquerda, localize o **`.env.example`**. Crie um novo arquivo na mesma pasta chamado exatamente **`.env`** (botão direito na pasta → New File). Copie o conteúdo do `.env.example` para o `.env` e troque o texto de exemplo pela sua chave, deixando a linha assim: `GROQ_API_KEY=sua_chave_aqui`. Salve.
 
 A busca na web usa DuckDuckGo, que **não precisa de chave**. Então só a chave da Groq basta.
 
 ### Rodar
 
-Clique em **Run**, ou no terminal digite `python main.py` e tecle Enter.
+Na **primeira vez**, instale as bibliotecas: no terminal digite `pip install -r requirements.txt` e tecle Enter (só precisa uma vez). O CodeSandbox também tenta instalar sozinho ao abrir o projeto (tarefa "Instalar dependencias").
+
+Depois, para executar: digite `python main.py` e tecle Enter — ou use o botão **Run** (tarefa "Rodar o agente").
 O raciocínio do agente e a resposta final aparecem no console.
 
 ---

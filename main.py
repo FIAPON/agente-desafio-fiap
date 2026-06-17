@@ -21,7 +21,8 @@ load_dotenv()
 if not os.getenv("GROQ_API_KEY"):
     print("\n[ERRO] Nao encontrei a sua GROQ_API_KEY.")
     print("       Crie uma chave gratuita em https://console.groq.com/keys")
-    print("       e cole no painel de Secrets do CodeSandbox (ou no arquivo .env).\n")
+    print("       Depois copie o arquivo .env.example para um novo arquivo .env")
+    print("       e cole a sua chave na linha GROQ_API_KEY=...\n")
     sys.exit(1)
 
 
