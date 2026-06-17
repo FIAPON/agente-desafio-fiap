@@ -51,10 +51,29 @@ A busca na web usa DuckDuckGo, que **não precisa de chave**. Então só a chave
 
 ### Rodar
 
-Na **primeira vez**, instale as bibliotecas: no terminal digite `pip install -r requirements.txt` e tecle Enter (só precisa uma vez). O CodeSandbox também tenta instalar sozinho ao abrir o projeto (tarefa "Instalar dependencias").
+Tudo é feito no **Terminal** do CodeSandbox: uma área onde você digita um comando e tecla Enter.
 
-Depois, para executar: digite `python main.py` e tecle Enter — ou use o botão **Run** (tarefa "Rodar o agente").
-O raciocínio do agente e a resposta final aparecem no console.
+**Abrir o terminal:** na parte de baixo da tela há uma faixa de abas (PROBLEMS, OUTPUT, **TERMINAL**, PORTS). Clique em **TERMINAL** — aparece uma área escura com o cursor piscando. (Se não vir a faixa, no menu de cima: **Terminal → New Terminal**.)
+
+**Passo 1 — instalar as bibliotecas (só na primeira vez):** clique dentro do terminal, digite e tecle Enter:
+
+```
+pip install -r requirements.txt
+```
+
+Espere o cursor voltar a piscar sozinho (1 a 2 minutos).
+
+**Passo 2 — rodar o agente:** ainda no terminal, digite e tecle Enter:
+
+```
+python main.py
+```
+
+O raciocínio do agente e a resposta final aparecem ali mesmo, no terminal.
+
+**Passo 3 — testar outra configuração:** depois de alterar e salvar o `config.py`, repita só o Passo 2. Não precisa instalar de novo.
+
+> Atalho: em vez de digitar `python main.py`, você pode clicar no botão **Run** e escolher a tarefa **Rodar o agente**.
 
 ---
 
