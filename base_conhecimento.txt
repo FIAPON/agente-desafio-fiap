@@ -1,0 +1,16 @@
+Politica de reposicao de estoque da Loja Modelo:
+Sempre que o estoque de um produto ficar igual ou abaixo de 5 unidades, o agente deve recomendar a reposicao imediata. Acima de 5 unidades, nao e necessario repor.
+
+Politica de climatizacao da Loja Modelo:
+O ar-condicionado deve ser ligado sempre que a temperatura da loja ultrapassar 24 graus Celsius, para conforto dos clientes.
+
+Horario de funcionamento:
+A Loja Modelo funciona de segunda a sabado, das 9h as 19h, e nao abre aos domingos e feriados.
+
+Politica de trocas:
+Trocas sao aceitas em ate 30 dias apos a compra, mediante apresentacao da nota fiscal.
+
+ESTE ARQUIVO E A BASE DE CONHECIMENTO DO RAG.
+Voce pode editar, apagar e adicionar fatos aqui.
+Separe cada assunto por uma linha em branco.
+Depois, faca uma pergunta sobre o que escreveu e veja o agente responder com base neste documento.

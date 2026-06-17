@@ -1,0 +1,6 @@
+langchain==0.3.27
+langchain-groq==0.3.2
+langchain-community==0.3.27
+ddgs==9.0.0
+scikit-learn==1.5.2
+python-dotenv==1.0.1
