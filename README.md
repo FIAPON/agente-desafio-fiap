@@ -25,7 +25,7 @@ Se já tem conta, é só fazer login.
 
 Fork = criar a sua própria cópia, para editar sem afetar o original.
 
-1. Logado no GitHub, acesse **https://github.com/danvitoriano/agente-desafio-fiap**.
+1. Logado no GitHub, acesse **https://github.com/FIAPON/agente-desafio-fiap**.
 2. Clique no botão **Fork** (canto superior direito).
 3. Mantenha as opções padrão e clique em **Create fork**.
 4. Aguarde: o GitHub te leva para a **sua** cópia (o endereço passa a mostrar o seu usuário).
